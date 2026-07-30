@@ -114,6 +114,13 @@ Would you like to play again? (Y/N)
 
 ---
 
+## 🛠 Historical Info
+
+I first learned about this trick from this very informative You Tube video
+[Beautiful Card Trick - Numberphile](https://youtu.be/l7lP9y7Bb5g)
+
+
+
 ## 🚀 Future Ideas
 
 Add ANSI escape codes for colored terminal highlighting instead of `<` and `>` brackets. 
