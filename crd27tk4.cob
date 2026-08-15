@@ -82,6 +82,7 @@
        01 FILLER REDEFINES TBL-SUIT-DEF.
           03 TBL-SUIT              PIC X(1) OCCURS 4 TIMES.
        PROCEDURE DIVISION.
+       0000-MAIN.
       * Seed the random number generator with the current time
       *    ACCEPT TSTAMP FROM TIME-OF-DAY.
            MOVE TIME-OF-DAY TO TSTAMP.
